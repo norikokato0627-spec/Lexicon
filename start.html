@@ -61,7 +61,9 @@ code{font-family:"SF Mono",Menlo,monospace;font-size:14px}
 <li>
   <h3>3つの引き方を試す</h3>
   <p>検索欄の下で切り替えます。<b>前方一致</b>がふだん使い、<b>完全一致</b>は略語に、
-  <b>訳語も検索</b>は訳語や用例の中まで探したいときに使います。</p>
+  <b>訳語も検索</b>は訳語や用例の中まで探したいときに使います。
+  <span class="tip">「訳語も検索」が効くのは、用語集とPDIC形式の辞書です。EPWING形式の辞書は本文を探せないので、
+  このモードでは何も返しません。辞書が出てこないときは、前方一致に戻してみてください。</span></p>
 </li>
 <li>
   <h3>「すべて」と案件を切り替える</h3>
@@ -73,7 +75,7 @@ code{font-family:"SF Mono",Menlo,monospace;font-size:14px}
   <h3>残りの用語集も全部入れる</h3>
   <p>案件ごとのファイルは案件名を付けて、これまでの単語帳を合算したファイルは
   <b>案件名を付けずに</b>読み込みます。後者は「共通」に入り、どの案件を選んでいても一緒に引けます。
-  <span class="tip">5万語・100案件でも遅くなりません。</span></p>
+  <span class="tip">8万語でも遅くなりません。</span></p>
 </li>
 <li>
   <h3>語を足す・直す</h3>
@@ -84,6 +86,8 @@ code{font-family:"SF Mono",Menlo,monospace;font-size:14px}
   <h3>辞書を開く（持っていれば）</h3>
   <p>「用語集と辞書」→「辞書」から、PDIC形式（.dic）やEPWING形式の辞書を追加します。
   追加すると、用語集と辞書をまとめて串刺しで引けます。
+  辞書は語の頭から引きます。「カテ」で「カテーテル」は出ますが、「テル」では出ません。
+  用語集は語の途中からでも出ます。
   <span class="tip">辞書がなくても、用語集だけで使えます。</span></p>
 </li>
 <li>
@@ -139,7 +143,10 @@ Steps 1 to 4 alone are enough to start using it today.</p>
 <li>
   <h3>Try the three ways of searching</h3>
   <p>Below the search box: <b>Starts with</b> for everyday use, <b>Exact</b> for abbreviations, and
-  <b>Full text</b> to search inside translations and examples as well.</p>
+  <b>Full text</b> to search inside translations and examples as well.
+  <span class="tip">Full text works on your glossary and on PDIC dictionaries. EPWING dictionaries
+  cannot be searched by their text, so they return nothing in this mode — switch back to Starts with
+  if a dictionary stops answering.</span></p>
 </li>
 <li>
   <h3>Switch between “All” and an assignment</h3>
@@ -151,7 +158,7 @@ Steps 1 to 4 alone are enough to start using it today.</p>
   <h3>Bring in the rest of your glossaries</h3>
   <p>Import each job's file with its assignment name. If you keep one large combined file, import it
   <b>without</b> a name: it lands in Shared and is searched whichever assignment you choose.
-  <span class="tip">50,000 terms across 100 assignments still search instantly.</span></p>
+  <span class="tip">80,000 terms still search instantly.</span></p>
 </li>
 <li>
   <h3>Add and edit terms</h3>
@@ -162,6 +169,8 @@ Steps 1 to 4 alone are enough to start using it today.</p>
   <h3>Open your dictionaries, if you have any</h3>
   <p>“Glossary &amp; dictionaries” → “Dictionaries” adds PDIC (.dic) and EPWING dictionaries. Once added,
   they are searched together with your glossary.
+  Dictionaries match from the start of a headword: “cathe” finds “catheter”, “theter” does not.
+  Your own glossary matches mid-word too.
   <span class="tip">The app works perfectly well without any.</span></p>
 </li>
 <li>

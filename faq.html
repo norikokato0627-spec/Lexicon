@@ -152,8 +152,15 @@ CATALOGS（辞書フォルダの一番上）と HONMON（DATAフォルダの中�
 PDIC形式（.dic）は、そのまま開けます。</p>
 
 <h3>辞書が0語と表示されます</h3>
-<p>iCloudのダウンロードが終わっていないことが多いです。ファイルアプリでその辞書を開き、
-雲のマークを押して実体をダウンロードしてから、選び直してください。</p>
+<p>EPWING形式の辞書は、見出し語の総数を持っていません。中身がすべて入っていても0と出ます。
+故障ではありません。実際に語を引いてみて、出てくれば問題ありません。<br>
+（1.7以降は語数そのものを表示しません。）</p>
+<p>引いても何も出ない場合は、iCloudのダウンロードが終わっていない可能性があります。
+ファイルアプリでその辞書を開き、雲のマークを押して実体をダウンロードしてから、選び直してください。</p>
+
+<h3>「訳語も検索」にすると辞書が出てきません</h3>
+<p>EPWING形式の辞書は本文を探せないので、このモードでは何も返しません。
+「前方一致」に戻してください。用語集とPDIC形式の辞書には効きます。</p>
 
 <h2>アプリの更新</h2>
 
@@ -338,8 +345,15 @@ being read are fetched.</p>
 PDIC dictionaries (.dic) open as they are.</p>
 
 <h3>A dictionary shows 0 entries</h3>
-<p>Usually the file has not finished downloading from iCloud. Open it in the Files app, tap the cloud icon to
-download it, then choose it again.</p>
+<p>EPWING dictionaries do not record how many headwords they hold, so one shows 0 even when all of it is
+there. Nothing is wrong. Look a word up: if it answers, the dictionary is fine.<br>
+(From 1.7 the count is no longer shown at all.)</p>
+<p>If nothing comes back either, the file may not have finished downloading from iCloud. Open it in the Files
+app, tap the cloud icon to download it, then choose it again.</p>
+
+<h3>A dictionary returns nothing in “Full text”</h3>
+<p>EPWING dictionaries cannot be searched by their text, so they return nothing in this mode. Switch back to
+“Starts with”. Full text works on your glossary and on PDIC dictionaries.</p>
 
 <h2>Updates</h2>
 
