@@ -45,6 +45,14 @@ Available on the App Store. Launch price ¥2,000 until 31 January 2027; ¥3,000 
 For questions or problem reports, please email **[lexicon.support2026@gmail.com](mailto:lexicon.support2026@gmail.com)**.
 As the app is developed by one person, replies may take a few days.
 
+## 使い方ガイド / Illustrated guide
+
+図で見る使い方。用語集の作り方から、本番での引き方、案件の畳み方、辞書の入れ方まで。11ページのPDFです。紹介動画の参考資料でもあります。
+
+[使い方ガイドを開く（PDF） / Open the guide (PDF)](https://norikokato0627-spec.github.io/Lexicon/Lexicon-guide.pdf)
+
+An illustrated walkthrough in eleven pages: building a glossary, looking terms up while you work, folding an assignment away when it ends, and adding your own dictionaries.
+
 ## はじめの10ステップ / Ten steps to get started
 
 [はじめの10ステップ / Ten steps to get started](https://norikokato0627-spec.github.io/Lexicon/start.html)
