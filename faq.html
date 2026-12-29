@@ -151,6 +151,19 @@ CATALOGS（辞書フォルダの一番上）と HONMON（DATAフォルダの中�
 <p>これらはEBPocketなどでお使いください。EPWING形式（CATALOGS と DATA/HONMON があるもの）と
 PDIC形式（.dic）は、そのまま開けます。</p>
 
+<h3>古いPDIC辞書（.dic）が開けません</h3>
+<p>読めるのは<b>PDIC/Unicode形式（6.xx）</b>だけです。それより前の形式を選ぶと、
+「辞書形式が 5.xx です」のように<b>番号つきで</b>画面に出ます。まずその番号を確かめてください。</p>
+<p>古い辞書は、Windows版のPDIC/Unicodeで変換してから読み込みます。
+ただし<b>最新版のPDIC/Unicodeでは、古い辞書をもう変換できません</b>。配布元の案内では、次の手順になります。</p>
+<ol>
+<li>PDIC/Unicodeの配布ページから<b>旧安定版 Ver.5.4.33</b> を入れる</li>
+<li>その版で古い辞書を開き、辞書の変換を行う</li>
+<li>最新版を入れ直して、変換後の辞書が使えることを確かめる</li>
+</ol>
+<p><b>変換前の辞書は、念のため消さずに残しておいてください。</b>
+詳しくは<a href="https://pdic.sakura.ne.jp/unicode/qa.html">PDIC/UnicodeのQ&amp;A</a>をご覧ください。</p>
+
 <h3>辞書が0語と表示されます</h3>
 <p>EPWING形式の辞書は、見出し語の総数を持っていません。中身がすべて入っていても0と出ます。
 故障ではありません。実際に語を引いてみて、出てくれば問題ありません。<br>
@@ -343,6 +356,19 @@ being read are fetched.</p>
 </ul>
 <p>Please use an app such as EBPocket for those. EPWING dictionaries (with CATALOGS and DATA/HONMON) and
 PDIC dictionaries (.dic) open as they are.</p>
+
+<h3>An older PDIC dictionary (.dic) will not open</h3>
+<p>Only <b>PDIC/Unicode format (6.xx)</b> can be read. Choose an older one and the app says so
+<b>with the version number</b>, as in “辞書形式が 5.xx です”. Check that number first.</p>
+<p>An older dictionary has to be converted with PDIC/Unicode on Windows. Note that
+<b>the current PDIC/Unicode can no longer convert old dictionaries</b>. Its own guidance is:</p>
+<ol>
+<li>Install <b>the old stable release, Ver.5.4.33</b>, from the PDIC/Unicode download page</li>
+<li>Open the old dictionary in that release and run its dictionary conversion</li>
+<li>Reinstall the current release and check that the converted dictionary works</li>
+</ol>
+<p><b>Keep the original dictionary rather than deleting it.</b>
+See the <a href="https://pdic.sakura.ne.jp/unicode/qa.html">PDIC/Unicode Q&amp;A</a> for details.</p>
 
 <h3>A dictionary shows 0 entries</h3>
 <p>EPWING dictionaries do not record how many headwords they hold, so one shows 0 even when all of it is
