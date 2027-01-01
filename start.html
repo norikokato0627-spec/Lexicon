@@ -62,7 +62,7 @@ code{font-family:"SF Mono",Menlo,monospace;font-size:14px}
   <h3>3つの引き方を試す</h3>
   <p>検索欄の下で切り替えます。<b>前方一致</b>がふだん使い、<b>完全一致</b>は略語に、
   <b>訳語も検索</b>は訳語や用例の中まで探したいときに使います。
-  <span class="tip">「訳語も検索」が効くのは、用語集とPDIC形式の辞書です。EPWING形式の辞書は本文を探せないので、
+  <span class="tip">「訳語も検索」が効くのは用語集です。EPWING形式の辞書は本文を探せないので、
   このモードでは何も返しません。辞書が出てこないときは、前方一致に戻してみてください。</span></p>
 </li>
 <li>
@@ -84,11 +84,15 @@ code{font-family:"SF Mono",Menlo,monospace;font-size:14px}
 </li>
 <li>
   <h3>辞書を開く（持っていれば）</h3>
-  <p>「用語集と辞書」→「辞書」から、PDIC形式（.dic）やEPWING形式の辞書を追加します。
+  <p><b>EPWING形式</b>の辞書は、「用語集と辞書」→「辞書」から追加します。市販の辞書はたいていこの形式です。
   追加すると、用語集と辞書をまとめて串刺しで引けます。
   辞書は語の頭から引きます。「カテ」で「カテーテル」は出ますが、「テル」では出ません。
   用語集は語の途中からでも出ます。
   <span class="tip">辞書がなくても、用語集だけで使えます。</span></p>
+  <p><b>PDIC形式（.dic）</b>は辞書ではなく<b>用語集</b>に入ります。用語集を開いて
+  「PDIC辞書（.dic）から読み込む」から入れてください。入れたあとは語を編集でき、案件も付けられます。
+  <span class="tip">PDICは自分で作った語彙リストであることが多いので、読むだけの辞書ではなく、
+  育てられる用語集のほうに置いています。</span></p>
 </li>
 <li>
   <h3>見つからない語をChatGPTで調べる</h3>
@@ -148,7 +152,7 @@ Steps 1 to 4 alone are enough to start using it today.</p>
   <h3>Try the three ways of searching</h3>
   <p>Below the search box: <b>Starts with</b> for everyday use, <b>Exact</b> for abbreviations, and
   <b>Full text</b> to search inside translations and examples as well.
-  <span class="tip">Full text works on your glossary and on PDIC dictionaries. EPWING dictionaries
+  <span class="tip">Full text works on your glossary. EPWING dictionaries
   cannot be searched by their text, so they return nothing in this mode — switch back to Starts with
   if a dictionary stops answering.</span></p>
 </li>
@@ -171,11 +175,15 @@ Steps 1 to 4 alone are enough to start using it today.</p>
 </li>
 <li>
   <h3>Open your dictionaries, if you have any</h3>
-  <p>“Glossary &amp; dictionaries” → “Dictionaries” adds PDIC (.dic) and EPWING dictionaries. Once added,
-  they are searched together with your glossary.
+  <p><b>EPWING</b> dictionaries are added from “Glossary &amp; dictionaries” → “Dictionaries”. Most
+  published dictionaries come in this format. Once added, they are searched together with your glossary.
   Dictionaries match from the start of a headword: “cathe” finds “catheter”, “theter” does not.
   Your own glossary matches mid-word too.
   <span class="tip">The app works perfectly well without any.</span></p>
+  <p>A <b>PDIC</b> file (.dic) goes into the <b>glossary</b>, not the dictionaries. Open the glossary and
+  use “Import from a PDIC dictionary (.dic)”. Its terms can then be edited and carry an assignment.
+  <span class="tip">A PDIC file is usually a word list somebody wrote themselves, so it belongs with the
+  glossary you grow rather than with the dictionaries you only read.</span></p>
 </li>
 <li>
   <h3>Send a missing term to ChatGPT</h3>

@@ -9,7 +9,7 @@ iPhoneだけでも、iPadだけでも使えます。iPhoneはいつも手元に�
 
 - Numbers・Word・Pagesからも読み込めます（WordとPagesは文書の中の2列以上の表）
 - 用語集はアプリの中でそのまま追加・編集でき、ExcelとWordに書き出せます
-- PDIC・EPWING辞書も読め、用語集と辞書をまとめて串刺し検索できます
+- EPWING辞書を足して串刺し検索でき、PDICの辞書（.dic）は用語集に読み込んで編集できます
 - 見つからない語は、ボタンひとつでChatGPTに照会でき、答えをそのまま用語集に登録できます
 - iCloud Driveを通じて、iPhoneとiPadの間でワンタップで同期できます
 
@@ -19,7 +19,7 @@ An iPhone alone is enough, as is an iPad alone. Your iPhone is always to hand, s
 
 - Numbers, Word and Pages can be imported too (from Word and Pages it reads the tables of two or more columns)
 - Add and edit terms right in the app, and export to Excel or Word
-- Read PDIC and EPWING dictionaries, and search your glossary and dictionaries together in one go
+- Add EPWING dictionaries and search them together with your glossary; PDIC files (.dic) import into the glossary, where they can be edited
 - Send a missing term to ChatGPT with one tap, and save the answer straight into your glossary
 - Sync between iPhone and iPad with one tap through iCloud Drive
 

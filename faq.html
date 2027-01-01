@@ -134,7 +134,7 @@ CSVは「その他」の中にあります。<br>
 <p>PDICに取り込むときは、「辞書設定＜詳細＞ → 辞書変換」で、<b>変換元ファイル形式を「CSV形式」</b>にしてください。
 「PDICテキスト形式」のままだと、1語しか取り込まれません。</p>
 
-<h2>辞書（PDIC・EPWING）</h2>
+<h2>辞書（EPWING）</h2>
 
 <h3>大きなEPWING辞書が開けません</h3>
 <p>zipのまま開こうとすると、辞書によっては数百MBを取り出すことになり、途中で止まることがあります。
@@ -148,8 +148,15 @@ CATALOGS（辞書フォルダの一番上）と HONMON（DATAフォルダの中�
 <li><b>.ebz</b>（EBZIPで圧縮された辞書。ファイル名の末尾が .ebz のもの）</li>
 <li><b>電子ブック（EB）形式</b>（本文が START というファイルのもの）</li>
 </ul>
-<p>これらはEBPocketなどでお使いください。EPWING形式（CATALOGS と DATA/HONMON があるもの）と
-PDIC形式（.dic）は、そのまま開けます。</p>
+<p>これらはEBPocketなどでお使いください。EPWING形式（CATALOGS と DATA/HONMON があるもの）は
+そのまま開けます。</p>
+
+<h3>PDICの辞書（.dic）が「辞書」から開けません</h3>
+<p><b>PDICは用語集に入ります。</b>用語集を開いて「PDIC辞書（.dic）から読み込む」を使ってください。
+入れたあとは語を編集でき、案件も付けられ、Excelに書き出せます。</p>
+<p>設定の「辞書」はEPWING専用です。以前にPDICを辞書として開いていた場合は、
+「PDIC辞書（.dic）から読み込む」→「いま開いている辞書から」で用語集へ移せます。
+移したあと、設定の辞書から元を閉じてください。</p>
 
 <h3>古いPDIC辞書（.dic）が開けません</h3>
 <p>読めるのは<b>PDIC/Unicode形式（6.xx）</b>だけです。それより前の形式を選ぶと、
@@ -354,8 +361,15 @@ being read are fetched.</p>
 <li><b>.ebz</b> — dictionaries compressed with EBZIP (file names ending in .ebz)</li>
 <li><b>Electronic Book (EB) format</b> — where the text file is called START</li>
 </ul>
-<p>Please use an app such as EBPocket for those. EPWING dictionaries (with CATALOGS and DATA/HONMON) and
-PDIC dictionaries (.dic) open as they are.</p>
+<p>Please use an app such as EBPocket for those. EPWING dictionaries (with CATALOGS and DATA/HONMON)
+open as they are.</p>
+
+<h3>A PDIC dictionary (.dic) will not open under “Dictionaries”</h3>
+<p><b>PDIC goes into the glossary.</b> Open the glossary and use “Import from a PDIC dictionary (.dic)”.
+Its terms can then be edited, carry an assignment, and be exported to Excel.</p>
+<p>“Dictionaries” in Settings is for EPWING only. If you had opened a PDIC file there before, move it
+across with “Import from a PDIC dictionary (.dic)” → “From a dictionary already open”, then close the
+original under Dictionaries.</p>
 
 <h3>An older PDIC dictionary (.dic) will not open</h3>
 <p>Only <b>PDIC/Unicode format (6.xx)</b> can be read. Choose an older one and the app says so
